@@ -131,7 +131,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
         centerTitle: true,
         backgroundColor: Colors.white,
         elevation: 0,
-        leading: const Icon(Icons.arrow_back, color: Colors.black),
         actions: [
           IconButton(
             icon: const Icon(Icons.edit, color: Colors.black),

@@ -1,7 +1,7 @@
+import 'package:activity/screens/main_chat_list_screen.dart';
 import 'package:flutter/material.dart';
 import 'interests_screen.dart';
 import 'matches_screen.dart';
-import 'chat_screen.dart';
 import 'profile_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -16,7 +16,7 @@ class _HomeScreenState extends State<HomeScreen> {
   final List<Widget> _screens = [
     InterestsScreen(),
     MatchesScreen(),
-    ChatScreen(),
+    MainChatListScreen(),
     ProfileScreen(),
   ];
 
